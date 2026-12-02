@@ -1,0 +1,46 @@
+{
+  "app_version": "1.0.0",
+  "training_date_utc": "2026-12-02 05:59 UTC",
+  "selected_model": "CatBoost Regressor",
+  "model_artifact": "model.cbm",
+  "target": "price",
+  "target_transform": "log1p / expm1",
+  "categorical_features": [
+    "state",
+    "city",
+    "zip_code"
+  ],
+  "numerical_features": [
+    "bed",
+    "bath",
+    "house_size",
+    "acre_lot"
+  ],
+  "split_strategy": "70% Train / 15% Validation / 15% Test stratified random split by state (chronological split omitted because prev_sold_date is a noisy prior-sale field not reliably linked to the recorded price).",
+  "split_counts": {
+    "train": 175044,
+    "validation": 37509,
+    "test": 37510
+  },
+  "catboost_config": {
+    "iterations": 1500,
+    "learning_rate": 0.07,
+    "depth": 8,
+    "loss_function": "RMSE",
+    "eval_metric": "RMSE",
+    "random_seed": 42,
+    "early_stopping_rounds": 75,
+    "verbose": 250,
+    "best_iteration": 1497
+  },
+  "supported_states_count": 49,
+  "supported_cities_count": 12352,
+  "supported_zips_count": 14669,
+  "dataset_limitations": [
+    "Records are filtered to status=='sold', but in scraped portal data, 'sold' does not independently guarantee a verified closing price versus the final listing price.",
+    "The dataset lacks property type (single-family vs. condo/townhome), year built, renovation history, school district ratings, and interior condition.",
+    "prev_sold_date contains noisy/erroneous entries (e.g., future typo years) and represents a prior sale date rather than a guaranteed transaction date for the recorded price; therefore, no synthetic historical price trend is fabricated.",
+    "Missing lot sizes (acre_lot), common in condominium listings, were imputed using local city/state medians.",
+    "Extreme outliers (prices < $25K or > $5M, >10 beds/baths, >15,000 sq ft) were excluded to prevent commercial/data-entry anomalies from distorting residential valuation."
+  ]
+}

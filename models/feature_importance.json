@@ -1,0 +1,30 @@
+[
+  {
+    "feature": "state",
+    "importance": 25.0852
+  },
+  {
+    "feature": "house_size",
+    "importance": 21.6626
+  },
+  {
+    "feature": "zip_code",
+    "importance": 18.8767
+  },
+  {
+    "feature": "city",
+    "importance": 12.8111
+  },
+  {
+    "feature": "bath",
+    "importance": 10.0111
+  },
+  {
+    "feature": "acre_lot",
+    "importance": 7.3459
+  },
+  {
+    "feature": "bed",
+    "importance": 4.2074
+  }
+]

@@ -1,0 +1,312 @@
+{
+  "selected_model": "CatBoost Regressor",
+  "models": {
+    "CatBoost Regressor": {
+      "r2": 0.7667,
+      "mae": 106613.29,
+      "rmse": 220794.9,
+      "median_ae": 53169.81
+    },
+    "Linear Regression": {
+      "r2": 0.5357,
+      "mae": 128326.78,
+      "rmse": 311477.86,
+      "median_ae": 64201.53
+    }
+  },
+  "best_metrics": {
+    "r2": 0.7667,
+    "mae": 106613.29,
+    "rmse": 220794.9,
+    "median_ae": 53169.81
+  },
+  "state_errors": [
+    {
+      "state": "Utah",
+      "test_count": 57,
+      "mae": 389977.43,
+      "median_ae": 342640.64,
+      "median_actual": 1295000.0
+    },
+    {
+      "state": "Hawaii",
+      "test_count": 30,
+      "mae": 344544.55,
+      "median_ae": 177247.68,
+      "median_actual": 862500.0
+    },
+    {
+      "state": "California",
+      "test_count": 6249,
+      "mae": 214883.24,
+      "median_ae": 111744.46,
+      "median_actual": 699999.0
+    },
+    {
+      "state": "Montana",
+      "test_count": 106,
+      "mae": 211213.24,
+      "median_ae": 88876.3,
+      "median_actual": 422500.0
+    },
+    {
+      "state": "District of Columbia",
+      "test_count": 185,
+      "mae": 179170.49,
+      "median_ae": 103377.93,
+      "median_actual": 700000.0
+    },
+    {
+      "state": "Washington",
+      "test_count": 1810,
+      "mae": 135575.46,
+      "median_ae": 77808.67,
+      "median_actual": 540000.0
+    },
+    {
+      "state": "Colorado",
+      "test_count": 240,
+      "mae": 128010.61,
+      "median_ae": 62949.9,
+      "median_actual": 457052.5
+    },
+    {
+      "state": "Massachusetts",
+      "test_count": 1452,
+      "mae": 122080.19,
+      "median_ae": 68804.0,
+      "median_actual": 499450.0
+    },
+    {
+      "state": "New York",
+      "test_count": 1242,
+      "mae": 120870.37,
+      "median_ae": 57297.9,
+      "median_actual": 259450.0
+    },
+    {
+      "state": "Oregon",
+      "test_count": 594,
+      "mae": 110000.98,
+      "median_ae": 71964.8,
+      "median_actual": 493000.0
+    },
+    {
+      "state": "Florida",
+      "test_count": 3757,
+      "mae": 104263.67,
+      "median_ae": 51646.92,
+      "median_actual": 329900.0
+    },
+    {
+      "state": "Rhode Island",
+      "test_count": 249,
+      "mae": 95433.85,
+      "median_ae": 41950.1,
+      "median_actual": 339900.0
+    },
+    {
+      "state": "New Jersey",
+      "test_count": 427,
+      "mae": 94438.1,
+      "median_ae": 55219.15,
+      "median_actual": 345000.0
+    },
+    {
+      "state": "Nevada",
+      "test_count": 192,
+      "mae": 92985.16,
+      "median_ae": 47715.63,
+      "median_actual": 449450.0
+    },
+    {
+      "state": "Maryland",
+      "test_count": 1269,
+      "mae": 83585.91,
+      "median_ae": 50758.12,
+      "median_actual": 370000.0
+    },
+    {
+      "state": "Arizona",
+      "test_count": 1650,
+      "mae": 80129.18,
+      "median_ae": 44925.43,
+      "median_actual": 395000.0
+    },
+    {
+      "state": "Virginia",
+      "test_count": 1658,
+      "mae": 78605.46,
+      "median_ae": 48296.0,
+      "median_actual": 400000.0
+    },
+    {
+      "state": "North Carolina",
+      "test_count": 999,
+      "mae": 77116.98,
+      "median_ae": 46062.45,
+      "median_actual": 310000.0
+    },
+    {
+      "state": "Tennessee",
+      "test_count": 184,
+      "mae": 73995.94,
+      "median_ae": 49314.94,
+      "median_actual": 274900.0
+    },
+    {
+      "state": "Idaho",
+      "test_count": 226,
+      "mae": 73425.09,
+      "median_ae": 52954.22,
+      "median_actual": 437000.0
+    },
+    {
+      "state": "Arkansas",
+      "test_count": 159,
+      "mae": 72358.61,
+      "median_ae": 50255.18,
+      "median_actual": 260000.0
+    },
+    {
+      "state": "Delaware",
+      "test_count": 162,
+      "mae": 72337.97,
+      "median_ae": 40999.36,
+      "median_actual": 327450.0
+    },
+    {
+      "state": "Georgia",
+      "test_count": 1287,
+      "mae": 70083.78,
+      "median_ae": 45279.9,
+      "median_actual": 320000.0
+    },
+    {
+      "state": "Minnesota",
+      "test_count": 946,
+      "mae": 69775.37,
+      "median_ae": 46273.74,
+      "median_actual": 299900.0
+    },
+    {
+      "state": "South Carolina",
+      "test_count": 285,
+      "mae": 69543.1,
+      "median_ae": 44002.04,
+      "median_actual": 278720.0
+    },
+    {
+      "state": "New Mexico",
+      "test_count": 357,
+      "mae": 69306.81,
+      "median_ae": 40117.17,
+      "median_actual": 279900.0
+    },
+    {
+      "state": "Texas",
+      "test_count": 3895,
+      "mae": 68735.46,
+      "median_ae": 38725.03,
+      "median_actual": 315000.0
+    },
+    {
+      "state": "Alabama",
+      "test_count": 327,
+      "mae": 68610.04,
+      "median_ae": 45648.99,
+      "median_actual": 230000.0
+    },
+    {
+      "state": "Illinois",
+      "test_count": 1458,
+      "mae": 67335.41,
+      "median_ae": 44098.5,
+      "median_actual": 250000.0
+    },
+    {
+      "state": "Pennsylvania",
+      "test_count": 1361,
+      "mae": 64464.76,
+      "median_ae": 44337.19,
+      "median_actual": 245000.0
+    },
+    {
+      "state": "Louisiana",
+      "test_count": 128,
+      "mae": 59898.53,
+      "median_ae": 46255.03,
+      "median_actual": 195450.0
+    },
+    {
+      "state": "Kentucky",
+      "test_count": 294,
+      "mae": 58788.41,
+      "median_ae": 42229.24,
+      "median_actual": 210000.0
+    },
+    {
+      "state": "Michigan",
+      "test_count": 272,
+      "mae": 58322.12,
+      "median_ae": 39516.61,
+      "median_actual": 179950.0
+    },
+    {
+      "state": "West Virginia",
+      "test_count": 165,
+      "mae": 56981.87,
+      "median_ae": 44059.79,
+      "median_actual": 225000.0
+    },
+    {
+      "state": "Iowa",
+      "test_count": 453,
+      "mae": 56814.01,
+      "median_ae": 40347.15,
+      "median_actual": 207000.0
+    },
+    {
+      "state": "Wisconsin",
+      "test_count": 414,
+      "mae": 56445.12,
+      "median_ae": 38729.13,
+      "median_actual": 239900.0
+    },
+    {
+      "state": "Missouri",
+      "test_count": 719,
+      "mae": 53574.02,
+      "median_ae": 34876.36,
+      "median_actual": 209900.0
+    },
+    {
+      "state": "Oklahoma",
+      "test_count": 888,
+      "mae": 51523.4,
+      "median_ae": 31637.34,
+      "median_actual": 214900.0
+    },
+    {
+      "state": "Mississippi",
+      "test_count": 75,
+      "mae": 48496.11,
+      "median_ae": 35647.54,
+      "median_actual": 174900.0
+    },
+    {
+      "state": "Ohio",
+      "test_count": 1033,
+      "mae": 47697.91,
+      "median_ae": 32625.84,
+      "median_actual": 159900.0
+    },
+    {
+      "state": "Kansas",
+      "test_count": 186,
+      "mae": 45209.14,
+      "median_ae": 29702.26,
+      "median_actual": 139900.0
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "raw_records": 2226382,
+  "raw_status_counts": {
+    "for_sale": 1389306,
+    "sold": 812009,
+    "ready_to_build": 25067
+  },
+  "sold_records": 812009,
+  "duplicates_removed": 91,
+  "missing_acre_lot_imputed": 86953,
+  "cleaned_full_records": 689953,
+  "modeling_sample_records": 250063,
+  "dashboard_sample_records": 25000,
+  "supported_states_count": 49,
+  "supported_cities_count": 12352,
+  "supported_zips_count": 14669,
+  "overall_median_price": 364900.0,
+  "overall_mean_price": 486170.09,
+  "overall_median_ppsf": 201.61,
+  "thresholds": {
+    "status": "sold",
+    "price_min": 25000.0,
+    "price_max": 5000000.0,
+    "bed_min": 1,
+    "bed_max": 10,
+    "bath_min": 1,
+    "bath_max": 10,
+    "house_size_min": 300.0,
+    "house_size_max": 15000.0,
+    "acre_lot_min": 0.01,
+    "acre_lot_max": 100.0,
+    "price_per_sqft_min": 20.0,
+    "price_per_sqft_max": 2500.0,
+    "target_sample_size": 250000,
+    "min_records_per_state": 500,
+    "dashboard_sample_size": 25000,
+    "random_seed": 42
+  },
+  "limitations": [
+    "Records are filtered to status=='sold', but in scraped portal data, 'sold' does not independently guarantee a verified closing price versus the final listing price.",
+    "The dataset lacks property type (single-family vs. condo/townhome), year built, renovation history, school district ratings, and interior condition.",
+    "prev_sold_date contains noisy/erroneous entries (e.g., future typo years) and represents a prior sale date rather than a guaranteed transaction date for the recorded price; therefore, no synthetic historical price trend is fabricated.",
+    "Missing lot sizes (acre_lot), common in condominium listings, were imputed using local city/state medians.",
+    "Extreme outliers (prices < $25K or > $5M, >10 beds/baths, >15,000 sq ft) were excluded to prevent commercial/data-entry anomalies from distorting residential valuation."
+  ]
+}

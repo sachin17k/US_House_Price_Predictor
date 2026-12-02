@@ -1,0 +1,1 @@
+"""EstateIQ dashboard page views."""

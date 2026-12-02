@@ -1,0 +1,442 @@
+/* EstateIQ Terminal — Dark Obsidian & Emerald Design System */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap');
+
+:root {
+    --bg-canvas: #0A0A0D;
+    --bg-elevated: #141419;
+    --bg-subtle: #1C1C24;
+    --border: #27272A;
+    --border-hover: #3F3F46;
+    --text-primary: #FFFFFF;
+    --text-secondary: #D4D4D8;
+    --accent: #10B981;
+    --accent-hover: #059669;
+    --accent-soft: rgba(16, 185, 129, 0.14);
+    --positive: #34D399;
+    --negative: #F87171;
+}
+
+html, body, .stApp, [class*="css"] {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    color: var(--text-primary) !important;
+}
+
+.stApp {
+    background-color: var(--bg-canvas) !important;
+}
+
+/* Force high-contrast text on all Streamlit widgets & markdown */
+.stApp p, .stApp span, .stApp label, .stApp li, .stApp div {
+    color: inherit;
+}
+
+[data-testid="stWidgetLabel"] p,
+[data-testid="stWidgetLabel"] label {
+    color: #F4F4F5 !important;
+    font-weight: 500 !important;
+}
+
+[data-testid="stCaptionContainer"] p {
+    color: #D4D4D8 !important;
+}
+
+[data-testid="stMetricLabel"] p {
+    color: #D4D4D8 !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: #FFFFFF !important;
+}
+
+/* Selectbox, NumberInput, Slider & Dropdown high-contrast styling */
+[data-baseweb="select"] > div,
+[data-baseweb="input"] > div {
+    background-color: var(--bg-subtle) !important;
+    border-color: var(--border-hover) !important;
+    color: #FFFFFF !important;
+}
+
+[data-baseweb="select"] span,
+[data-baseweb="input"] input {
+    color: #FFFFFF !important;
+}
+
+/* Expander & Download button */
+[data-testid="stExpander"] {
+    background-color: var(--bg-elevated) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 10px !important;
+}
+
+[data-testid="stExpander"] summary p {
+    color: #FFFFFF !important;
+    font-weight: 600 !important;
+}
+
+.stDownloadButton > button {
+    background-color: var(--bg-subtle) !important;
+    border: 1px solid var(--border-hover) !important;
+    color: #FFFFFF !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+}
+
+.stDownloadButton > button:hover {
+    border-color: var(--accent) !important;
+    color: var(--accent) !important;
+}
+
+/* Hide sidebar completely for top-nav terminal layout */
+[data-testid="stSidebar"],
+[data-testid="collapsedControl"] {
+    display: none !important;
+}
+
+.main .block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 3rem;
+    max-width: 1380px;
+}
+
+/* Top Navigation Bar */
+.top-nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand-mark {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: var(--accent-soft);
+    border: 1px solid rgba(16, 185, 129, 0.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.brand-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+}
+
+.brand-sub {
+    font-size: 11px;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.status-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background-color: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--text-secondary);
+    float: right;
+}
+
+.status-dot-ok {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: var(--accent);
+    display: inline-block;
+}
+
+.status-dot-err {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: var(--negative);
+    display: inline-block;
+}
+
+/* Horizontal radio styled as segmented control */
+div[role="radiogroup"][aria-orientation="horizontal"] {
+    background-color: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 4px;
+    gap: 4px;
+    display: inline-flex;
+}
+
+div[role="radiogroup"][aria-orientation="horizontal"] label {
+    border-radius: 7px;
+    padding: 6px 16px;
+    margin: 0 !important;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--text-secondary) !important;
+    transition: all 0.15s ease;
+}
+
+div[role="radiogroup"][aria-orientation="horizontal"] label p {
+    color: var(--text-secondary) !important;
+}
+
+div[role="radiogroup"][aria-orientation="horizontal"] label:has(input:checked) {
+    background-color: var(--bg-subtle);
+    color: #FFFFFF !important;
+    border: 1px solid var(--border-hover);
+}
+
+div[role="radiogroup"][aria-orientation="horizontal"] label:has(input:checked) p {
+    color: #FFFFFF !important;
+}
+
+/* Editorial Page Header */
+.hero-banner {
+    background: linear-gradient(135deg, #141419 0%, #0E1513 100%);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px 28px;
+    margin: 12px 0 20px 0;
+}
+
+.scope-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background-color: var(--accent-soft);
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 10px;
+}
+
+.page-title {
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: -0.025em;
+    margin: 0 0 6px 0;
+    line-height: 1.2;
+}
+
+.page-subtitle {
+    font-size: 14.5px;
+    color: var(--text-secondary);
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* KPI Cards */
+.kpi-card {
+    background-color: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+    height: 100%;
+}
+
+.kpi-card:hover {
+    border-color: var(--border-hover);
+    transform: translateY(-1px);
+}
+
+.kpi-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.kpi-label {
+    font-size: 11.5px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-secondary);
+}
+
+.kpi-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: var(--accent-soft);
+    border: 1px solid rgba(16, 185, 129, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent);
+}
+
+.kpi-value {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    margin-bottom: 6px;
+}
+
+.kpi-meta {
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+/* Content Cards & Native Bordered Containers */
+.eiq-card,
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background-color: var(--bg-elevated) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 12px !important;
+    padding: 20px 22px !important;
+    margin-bottom: 16px;
+}
+
+/* Valuation Hero Card */
+.prediction-hero {
+    background: linear-gradient(180deg, #161A19 0%, #141419 100%);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--accent);
+    border-radius: 12px;
+    padding: 24px 26px;
+    margin-bottom: 16px;
+}
+
+.prediction-hero-label {
+    font-size: 11.5px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent);
+    margin-bottom: 6px;
+}
+
+.prediction-hero-value {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+    font-size: 42px;
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    margin-bottom: 10px;
+}
+
+.prediction-hero-sub {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 14px;
+}
+
+.delta-positive {
+    color: var(--positive);
+    font-weight: 600;
+}
+
+.delta-negative {
+    color: var(--negative);
+    font-weight: 600;
+}
+
+.spec-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+}
+
+.spec-pill {
+    display: inline-flex;
+    align-items: center;
+    background-color: var(--bg-subtle);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 12.5px;
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.disclaimer-box {
+    background-color: rgba(255, 255, 255, 0.02);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 11px 14px;
+    font-size: 12px;
+    color: var(--text-secondary);
+    line-height: 1.5;
+    margin-top: 14px;
+}
+
+/* Native st.metric tiles */
+[data-testid="stMetric"] {
+    background-color: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 16px;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 14px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    padding: 8px 14px;
+}
+
+.stTabs [aria-selected="true"] {
+    color: var(--accent) !important;
+}
+
+/* Buttons */
+.stButton > button[kind="primary"] {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: #042F2E;
+    font-weight: 700;
+    border-radius: 8px;
+    padding: 0.6rem 1.2rem;
+}
+
+.stButton > button[kind="primary"]:hover {
+    background-color: var(--accent-hover);
+    border-color: var(--accent-hover);
+    color: #FFFFFF;
+}
+
+.stButton > button[kind="secondary"] {
+    background-color: var(--bg-subtle);
+    border: 1px solid var(--border);
+    color: var(--text-primary);
+    font-weight: 500;
+    border-radius: 8px;
+}
+
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+header[data-testid="stHeader"] {
+    background-color: rgba(10, 10, 13, 0.8);
+}
